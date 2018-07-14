@@ -10,6 +10,8 @@ Se crea una clase llamada _comunication_, esta será el protocolo de comunicaci�
 
 ![](https://github.com/AGV-G1USB/Firmware/blob/master/Protocolo%20de%20Comunicaci%C3%B3n.PNG)
 
+En donde la variable PWM es quien dirá el valor de voltaje que se debe aplicar en el motor y la variable dirección dirá el sentido en que debe girar la rueda.
+
 ``` Python
 def communication(pwm1, pwm2, direction1, direction2):
     pwm1 = int(pwm1)
