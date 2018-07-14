@@ -20,4 +20,4 @@ Los pines utilizados del DEMOQE128 fueron:
 
 
 ##
-[Regresar a la página anterior](https://github.com/Lira-Electronica/Inicio/wiki)
+[Regresar a la página anterior](https://github.com/AGV-G1USB/Firmware/wiki)
