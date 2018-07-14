@@ -6,7 +6,9 @@ Para lograr la comunicación entre el lenguaje de alto nivel y el DEMO, se utili
 ...
 ```
 
+Se crea una clase llamada _comunication_, esta será el protocolo de comunicación implementado en el proyecto, en la cual se pasarán los valores del PWM y dirección del motor derecho y PWM y dirección del motor izquierdo hacia el CodeWarrior, y luego hacia el DEMOQE128.
 
+![](https://github.com/AGV-G1USB/Firmware/blob/master/Protocolo%20de%20Comunicaci%C3%B3n.PNG)
 
 ``` Python
 def communication(pwm1, pwm2, direction1, direction2):
