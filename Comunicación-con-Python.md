@@ -19,3 +19,7 @@ def communication(pwm1, pwm2, direction1, direction2):
 ...
     bluetoothS.close() 
 ```
+
+
+#
+[Regresar a la página anterior](https://github.com/AGV-G1USB/Firmware/wiki)
